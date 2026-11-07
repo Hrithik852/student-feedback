@@ -1,0 +1,139 @@
+$primary-color: #0E9F8E;
+$bg-color: #FFF8F8;
+$text-primary: #1A3E3B;
+
+.list-view-container {
+  padding: 2rem;
+  background-color: $bg-color;
+  min-height: 100%;
+
+  .page-title {
+    color: $primary-color;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+  }
+
+  .list-view-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    
+    .filter-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: white;
+      border: 1.5px solid $primary-color;
+      border-radius: 12px;
+      padding: 0.4rem 1rem;
+      transition: all 0.2s;
+
+      &:hover {
+        background: rgba($primary-color, 0.03);
+      }
+
+      .filter-icon {
+        color: $primary-color;
+      }
+
+      .filter-select {
+        border: none;
+        background: transparent;
+        color: $primary-color;
+        font-weight: 600;
+        font-size: 0.95rem;
+        cursor: pointer;
+        outline: none;
+        padding-right: 0.5rem;
+        
+        // Remove default arrow in some browsers
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        
+        option {
+          background: white;
+          color: $text-primary;
+        }
+      }
+    }
+  }
+
+  .list-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    overflow-x: auto;
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    
+    th {
+      text-align: left;
+      padding: 1rem;
+      color: #6B7280;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-bottom: 1px solid #F3F4F6;
+      
+      .th-content {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        .sort-icon { opacity: 0.5; }
+      }
+    }
+    
+    td {
+      padding: 1.25rem 1rem;
+      color: $text-primary;
+      font-size: 0.95rem;
+      border-bottom: 1px solid #F3F4F6;
+      
+      &.name-cell { font-weight: 500; }
+    }
+    
+    tr:last-child td { border-bottom: none; }
+    
+    .badge {
+      padding: 0.3rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      
+      &.dept {
+        background: #FDECEC;
+        color: $text-primary;
+        border: 1px solid #FCA5A5;
+      }
+    }
+
+    .action-btn-sm {
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      &.demote {
+        background: #FEE2E2;
+        color: #DC2626;
+        border: 1px solid #FECACA;
+        &:hover { background: #FECACA; }
+      }
+
+      &.promote {
+        background: #DCFCE7;
+        color: #16A34A;
+        border: 1px solid #BBF7D0;
+        &:hover { background: #BBF7D0; }
+      }
+    }
+  }
+}

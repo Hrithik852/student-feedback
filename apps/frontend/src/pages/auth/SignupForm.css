@@ -1,0 +1,94 @@
+/* ... previous styles ... */
+.signup-form-container{
+  display: flex;
+
+
+}
+
+.department-select {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 3rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background-color: white;
+  color: #334155;
+  cursor: pointer;
+  appearance: none; /* Remove default arrow */
+}
+.right-panel{
+  margin-top: 50px;
+}
+.error-message {
+  background-color: #fee2e2;
+  color: #ef4444;
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  border: 1px solid #fecaca;
+}
+
+/* Add some extra styling for the hero section to look closer to the design */
+.hero-text h1 {
+  font-size: 3.5rem;
+  color: #0d9488;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+.password-hint {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.4rem;
+}
+
+/* Hide browser's default password visibility button across all browsers */
+input[type="password"] {
+  font-size: 1rem;
+}
+
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none !important;
+}
+
+input[type="password"]::-webkit-credentials-auto-fill-button {
+  display: none !important;
+}
+
+/* Chrome/Edge specific */
+input[type="password"]::-webkit-outer-spin-button,
+input[type="password"]::-webkit-inner-spin-button {
+  display: none !important;
+}
+
+/* Firefox - ensure no decorations */
+input[type="password"]::placeholder {
+  opacity: 1;
+}
+
+.google-btn{
+  height: 50px;
+}
+form{
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-btn{
+   width: 100%;
+  padding: 1rem;
+  background-color: #0d9488;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+.a{
+  color: #0d9488;
+
+}

@@ -1,0 +1,62 @@
+.about-us-page {
+  padding: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 56rem;
+}
+
+.page-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.content-card {
+  &--blue {
+    background-color: #eff6ff;
+    .content-card__title {
+      color: #2563eb;
+    }
+  }
+  &--green {
+    background-color: #f0fdf4;
+    .content-card__title {
+      color: #16a34a;
+    }
+  }
+  &--purple {
+    background-color: #faf5ff;
+    .content-card__title {
+      color: #9333ea;
+    }
+  }
+  &--indigo {
+    background-color: #eef2ff;
+    .content-card__title {
+      color: #4f46e5;
+    }
+  }
+}
+
+.content-card__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.content-card__text {
+  color: #374151;
+  font-size: 1.125rem;
+
+  &--mb-4 {
+    margin-bottom: 1rem;
+  }
+}
+
+.content-card__list {
+  color: #374151;
+  font-size: 1.125rem;
+  & > * + * {
+    margin-top: 0.5rem;
+  }
+}

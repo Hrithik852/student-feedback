@@ -1,0 +1,108 @@
+@use 'mixins';
+@use 'styles';
+.login-page {
+  padding: 2rem;
+  @include mixins.flex(center,center,column);
+  gap:50px;
+  h1{
+    color: styles.$primary-color;
+    font-weight: bolder;
+    font-size: 3.5em;
+  }
+}
+
+.login-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+
+.role-selection-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  width: 300px;
+  height: 300px;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+background-color: #EBFCF9;
+  &:hover {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  }
+
+  &--selected {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+
+    &.role-card--blue {
+      border-color: #2563eb;
+    }
+    &.role-card--green {
+      border-color: styles.$primary-color;
+    }
+    &.role-card--purple {
+      border-color: #9333ea;
+    }
+    &.role-card--red {
+      border-color: #dc2626;
+    }
+  }
+}
+
+.role-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.role-card__icon {
+  font-size: 3.75rem;
+  margin-bottom: 1rem;
+}
+
+.role-card__name {
+  font-size: 2rem;
+  font-weight: 900;
+  text-align: center;
+  color: styles.$primary-color;
+}
+
+.role-card__selected-badge {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 0.375rem;
+}
+
+.continue-button-container {
+ 
+  text-align: center;
+  button{
+    background-color: styles.$primary-color;
+    padding: 15px 30px;
+font-size: 1em;
+&:hover{
+  background-color: #ebfcf9;
+  color: styles.$black;
+}
+  }
+
+}

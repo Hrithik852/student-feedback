@@ -1,0 +1,183 @@
+@use 'mixins' as *;
+
+$primary-teal: #00AF8D;
+$text-light-teal: #5BBFA8;
+$bg-light: #F2F2F2;
+$border-gray: #E5E7EB;
+
+.auth-wrapper {
+overflow: hidden;
+
+  @include flex(center, center);
+  min-height: 100vh;
+  
+  font-family: 'Inter', sans-serif;
+  padding: 40px;
+  padding-right: 80px;
+padding-top: 0;
+  .container {
+    
+    @include flex(space-between, center);
+  margin-top: -130px;
+    width: 100vw;
+    max-width: 100vw;
+    gap: 80px;
+    padding: 0 50px;
+    .bg{
+      position: absolute;
+      top: -110px;
+      right: 0; 
+      z-index: 0;
+    }
+  }
+
+  .branding-section {
+    flex: 1;
+    
+    .logo-placeholder {
+      color: $primary-teal;
+      font-weight: 700;
+      font-size: 24px;
+      margin-bottom: 60px;
+    }
+
+    h1 {
+      font-size:4.5em;
+      font-weight: 900;
+  
+      color: $primary-teal;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      width: 80%;
+    }
+
+    p {
+      color: #4B5563;
+      font-size: 1.1em;
+      line-height: 1.6;
+      max-width: 450px;
+    }
+  }
+
+  .signup-box {
+    width: 582px;
+    background: #FFFFFF;
+    padding: 48px;
+    border-radius: 20px;
+    border: 1px solid $border-gray;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+position: relative;
+z-index: 1;
+    h2 {
+      color: $primary-teal;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+
+      label {
+        display: block;
+        color: $primary-teal;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .input-wrapper {
+        position: relative;
+
+        input {
+          width: 100%;
+          padding: 14px 14px 14px 44px;
+          border: 1px solid $border-gray;
+          border-radius: 10px;
+          background-color: #FAFAFA;
+          
+          &:focus { 
+            outline: 2px solid rgba($primary-teal, 0.2);
+            border-color: $primary-teal;
+          }
+        }
+
+        .icon-l { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); }
+        .icon-r { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); cursor: pointer; }
+      }
+
+      .hint-text {
+        font-size: 13px;
+        color: $text-light-teal;
+        margin-top: 8px;
+      }
+    }
+
+    .remember-me {
+      @include flex(flex-start, center);
+      gap: 10px;
+      margin: 20px 0;
+      color: $primary-teal;
+      font-size: 14px;
+      
+      input { accent-color: $primary-teal; }
+    }
+
+    .signup-btn {
+      width: 100%;
+      background-color: $primary-teal;
+      color: white;
+      padding: 16px;
+      border-radius: 50px;
+      border: none;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .divider {
+      @include flex(center, center);
+      margin: 24px 0;
+      color: #9CA3AF;
+      font-size: 12px;
+      &::before, &::after { content: ""; flex: 1; height: 1px; background: $border-gray; margin: 0 15px; }
+    }
+
+    .google-btn {
+      @include flex(center, center);
+      width: 100%;
+      background: #F2F2F2;
+      border: 1px solid $border-gray;
+      padding: 14px;
+      border-radius: 50px;
+      gap: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 14px;
+      color: #6B7280;
+      a {
+        cursor: pointer; color: $primary-teal; font-weight: 700; text-decoration: none; }
+    }
+  }
+  .error-border {
+    border-color: #ff4d4d !important;
+    background-color: #fff5f5 !important;
+  }
+
+  .error-msg {
+    color: #ff4d4d;
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: 500;
+  }
+}
+
+.signup-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+
+}

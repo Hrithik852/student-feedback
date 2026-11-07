@@ -1,0 +1,60 @@
+@use 'mixins';
+@use 'styles';
+.home-page {
+  padding: 100px;
+@include mixins.flex(space-between);
+
+
+.home-left{
+  @include mixins.flex(end,start,column);
+  gap: 5px;
+  padding-right: 50px;
+  padding-top: 120px;
+  h1{
+    color:styles.$primary-color ;
+    font-size: 4.5rem;
+    font-weight: bold;
+    font-family: styles.$primary-font;
+  }
+  p{
+    width: 60%;
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+  }
+  .home-buttons{
+    @include mixins.flex(center,center,row);
+    gap:15px;
+    padding-top: 20px;
+    button{
+      padding: 15px 35px;
+      background-color: styles.$primary-color;
+      border: none;
+      color: white;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .home-button-2{
+      padding: 15px 45px;
+      background-color:styles.$light-blue ;
+      color: styles.$black;
+    }
+    .home-button-2:hover{
+      background-color: styles.$primary-color;
+      color: styles.$white;
+      
+    }
+    .home-button-1:hover{
+      background-color:styles.$light-blue ;
+      color: styles.$black;
+
+    }
+    
+  }
+
+}
+.image{
+    
+     
+    }
+}

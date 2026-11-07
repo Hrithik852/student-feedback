@@ -1,0 +1,333 @@
+$primary: #0E9F8E;
+$primary-light: rgba(14, 159, 142, 0.1);
+$bg: #FFF8F8;
+$text: #1A3E3B;
+$muted: #6B7280;
+$border: #F0F0F0;
+
+.faculty-home {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 1.75rem;
+  padding: 2rem;
+  background: $bg;
+  min-height: 100%;
+
+  // ── Main Column ─────────────────────────────────────
+  &__main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  // ── Sidebar Column ──────────────────────────────────
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+}
+
+// ── Welcome Banner ─────────────────────────────────────
+.fh-banner {
+  background: $primary;
+  border-radius: 20px;
+  padding: 0 2.5rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  min-height: 190px;
+  overflow: hidden;
+  position: relative;
+
+  &__illustration {
+    flex-shrink: 0;
+    height: 190px;
+    display: flex;
+    align-items: flex-end;
+
+    img {
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+  }
+
+  &__text {
+    padding: 2rem 0 2rem 1.5rem;
+    color: white;
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      margin: 0 0 0.75rem;
+      line-height: 1.1;
+    }
+
+    p {
+      font-size: 1rem;
+      opacity: 0.88;
+      line-height: 1.55;
+      max-width: 420px;
+      margin: 0;
+    }
+  }
+}
+
+// ── Stats Row ──────────────────────────────────────────
+.fh-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.fh-stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+  border: 1px solid rgba($primary, 0.06);
+
+  &__icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: #E6F6F4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    &.alt { background: #FFF1F1; }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  &__label {
+    font-size: 0.92rem;
+    color: $primary;
+    font-weight: 600;
+  }
+
+  &__value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: $text;
+    line-height: 1;
+  }
+
+  &__rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: $muted;
+    margin-top: 2px;
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      background: #E6F6F4;
+      color: $primary;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+    }
+  }
+}
+
+// ── Card Base ─────────────────────────────────────────
+.fh-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+  border: 1px solid rgba($primary, 0.06);
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+  }
+
+  &__title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: $text;
+      margin: 0;
+    }
+  }
+}
+
+.fh-view-all {
+  background: none;
+  border: none;
+  color: $primary;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+  padding: 0;
+}
+
+// ── Feedback Forms List ───────────────────────────────
+.fh-forms-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.fh-form-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: none; }
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: $text;
+      margin: 0;
+    }
+  }
+
+  &__sub {
+    font-size: 0.85rem;
+    color: $muted;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: #9CA3AF;
+    margin-top: 6px;
+
+    .sep { opacity: 0.5; }
+  }
+}
+
+// ── Status Badges ─────────────────────────────────────
+.fh-badge {
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+
+  &.pending   { background: #F3F4F6; color: $muted; }
+  &.completed { background: #D1FAE5; color: #059669; }
+
+  &.small {
+    padding: 0.2rem 0.7rem;
+    font-size: 0.73rem;
+  }
+}
+
+// ── Updates List ─────────────────────────────────────
+.fh-updates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.fh-update {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+
+  &__icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: rgba(white, 0.35);
+  }
+
+  &__title {
+    font-weight: 600;
+    color: $primary;
+    margin: 0 0 5px;
+    font-size: 0.875rem;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.77rem;
+    color: $muted;
+  }
+
+  p { margin: 0; line-height: 1.4; }
+
+  &--success {
+    background: #B2E5DF;
+    color: darken($primary, 10%);
+    font-weight: 600;
+
+    .fh-update__icon { color: $primary; }
+  }
+
+  &--info {
+    background: white;
+    border: 1px solid $border;
+
+    .fh-update__icon {
+      background: $primary-light;
+      color: $primary;
+    }
+  }
+}
+
+// ── Rating Chart ─────────────────────────────────────
+.rating-chart {
+  padding: 0.5rem 0;
+  svg { overflow: visible; }
+}
+
+.chart-empty {
+  text-align: center;
+  color: $muted;
+  font-size: 0.875rem;
+  padding: 2rem 0;
+}
+
+// ── Misc ──────────────────────────────────────────────
+.fh-empty {
+  color: $muted;
+  font-size: 0.875rem;
+  text-align: center;
+  padding: 0.5rem 0;
+}
