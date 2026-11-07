@@ -94,7 +94,7 @@ const ProfilePage = ({ userRole }) => {
           <div className="photo-section">
             <div className="photo-placeholder">
               {formData.profileImage ? (
-                <img src={formData.profileImage.startsWith('http') ? formData.profileImage : `${(import.meta.env.VITE_API_URL || 'http://localhost:5000/api').replace('/api', '')}/${formData.profileImage}`} alt="Profile" className="profile-img-preview" />
+                <img src={formData.profileImage.startsWith('http') ? formData.profileImage : `${(import.meta.env.VITE_API_URL || '/api').replace(/\/api\/?$/, '')}/${formData.profileImage}`} alt="Profile" className="profile-img-preview" />
               ) : (
                 <User size={64} color="#6B21A8" />
               )}

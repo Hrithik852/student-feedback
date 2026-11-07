@@ -10,9 +10,15 @@ const principalRouter = require('./routes/principal.routes');
 const notificationRouter = require('./routes/notification.routes');
 const facultyRouter = require('./routes/faculty.routes');
 const app = express();
+const corsOrigin = process.env.CORS_ORIGIN
+    || (process.env.NODE_ENV === 'production' ? false : 'http://localhost:5173');
+
+app.get('/api/health', (req, res) => {
+    res.status(200).json({ status: 'ok' });
+});
 
 app.use(cors({
-    origin: process.env.CORS_ORIGIN || 'http://localhost:5173',
+    origin: corsOrigin,
     credentials: true
 }));
 app.use(cookieParser());
